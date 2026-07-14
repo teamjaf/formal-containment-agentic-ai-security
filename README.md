@@ -1,6 +1,6 @@
-# The Containment Gap
+# Containment-Based Security for Agentic Large Language Model Systems: Formal Foundations, Framework Audit, and Empirical Validation
 
-Code package for an ACML AI-for-Good workshop project on memory integrity and tool-use policy enforcement in agentic AI systems for public-benefit decision support.
+Code package for memory integrity and tool-use policy enforcement in agentic AI systems for public-benefit decision support.
 
 ## Repository Layout
 
